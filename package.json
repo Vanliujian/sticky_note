@@ -1,0 +1,21 @@
+{
+  "name": "sticky_note",
+  "version": "1.0.0",
+  "description": "便签第一版本,不忘开源初心",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "electron ."
+  },
+  "keywords": [
+    "note",
+    "sticky",
+    "electron",
+    "desktop"
+  ],
+  "author": "van",
+  "license": "ISC",
+  "devDependencies": {
+    "electron": "^38.1.2"
+  }
+}
